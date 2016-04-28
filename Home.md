@@ -1,6 +1,6 @@
 Welcome to the Raintree_test wiki!
 
-## MySQL Queries.
+###  MySQL Queries.
 
 1. query for 'patient' table creation
 CREATE TABLE patient (
